@@ -1,6 +1,6 @@
-# Guilhermitico Tweaks
+# GR Tweaks
 
-Site de vendas e downloads do Guilhermitico Tweaks.
+Site de vendas e downloads do GR Tweaks.
 
 - **Site:** https://guirodriguesxz.github.io/guilhermitico-tweaks/
 - **Baixar a ultima versao:** https://github.com/guirodriguesxz/guilhermitico-tweaks/releases/latest
